@@ -1,1 +1,1 @@
-# Amit-Kuilya
+# Solar-System-Simulation-Model
